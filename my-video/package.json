@@ -9,6 +9,7 @@
     "@remotion/cli": "4.0.472",
     "@remotion/tailwind-v4": "4.0.472",
     "ajv": "^8.20.0",
+    "lucide-react": "^1.17.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.472",
